@@ -1,23 +1,57 @@
-<<<<<<< HEAD
+# StockLio
+
+**A Java-based Inventory Management System**
+
+StockLio is a console-based inventory management system built with Java. It aims to simplify inventory operations by organizing product records, monitoring stock levels, and managing purchase orders through a centralized system.
+
+## Features
+
+- **Product Management** – Manage product information and records.
+- **Stock Management** – Monitor product quantities and inventory levels.
+- **Purchase Orders** – Organize and manage purchase orders.
+
+## Tech Stack
+
+- **Language:** Java
+- **Data Storage:** In development
+- **Development Environment:** Visual Studio Code
+
+## Project Structure
+
+```text
+StockLio/
+├── .vscode/
+├── bin/
+├── lib/
+└── src/
+    ├── models/
+    │   ├── Orders.java
+    │   ├── ProductManagement.java
+    │   └── StockManagement.java
+    └── App.java
+```
+
+## Project Status
+
+**Currently under development.**
+
+StockLio is being developed incrementally, with a focus on applying Java fundamentals, object-oriented programming, and clean code practices.
+
 ## Getting Started
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+1. Clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Make sure you have the Java Development Kit (JDK) installed.
+4. Run `App.java` to launch the application.
 
-## Folder Structure
+## Future Improvements
 
-The workspace contains two folders by default, where:
+- Persistent database integration
+- Input validation and error handling
+- Improved inventory tracking
+- Purchase order processing
+- Reporting and inventory summaries
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+---
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
-=======
-# StockLio
-Inventory system
->>>>>>> 34299954fcc968276d7bd318fa614db6b5bf4677
+*StockLio — Making inventory management more organized and efficient.*
