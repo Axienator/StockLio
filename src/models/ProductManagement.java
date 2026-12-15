@@ -6,11 +6,12 @@ public class ProductManagement {
 
     public Scanner sc = new Scanner(System.in);
 
+    public ArrayList<String> name = new ArrayList<>();
+    public ArrayList<Integer> quantity = new ArrayList<>();
+    public ArrayList<Double> price = new ArrayList<>();
+
     public void add_product() {
-        ArrayList<Object> products = new ArrayList<>();
-        ArrayList<String> name = new ArrayList<>();
-        ArrayList<Integer> quantity = new ArrayList<>();
-        ArrayList<Double> price = new ArrayList<>();
+
 
         System.out.println("Name of the Product: ");
         String product_name = sc.nextLine();
@@ -27,11 +28,13 @@ public class ProductManagement {
         quantity.add(product_quantity);
         price.add(product_price);
 
-        products.add(product_name);
-        products.add(product_quantity);
-        products.add(product_price);
+        System.out.println("Product Added!");
+    }
 
-        System.out.println(products);
+    public void view_product() {
+        System.out.println(name);
+        System.out.println(quantity);
+        System.out.println(price + "\n");
     }
 }
 
