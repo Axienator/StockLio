@@ -4,13 +4,13 @@ import java.util.Scanner;
 
 public class ProductManagement {
 
-    public Scanner sc = new Scanner(System.in);
+    public static Scanner sc = new Scanner(System.in);
 
-    public ArrayList<String> name = new ArrayList<>();
-    public ArrayList<Integer> quantity = new ArrayList<>();
-    public ArrayList<Double> price = new ArrayList<>();
+    public static ArrayList<String> name = new ArrayList<>();
+    public static ArrayList<Integer> quantity = new ArrayList<>();
+    public static ArrayList<Double> price = new ArrayList<>();
 
-    public void add_product() {
+    public static void add_product() {
 
 
         System.out.println("Name of the Product: ");
@@ -31,7 +31,7 @@ public class ProductManagement {
         System.out.println("Product Added!");
     }
 
-    public void view_product() {
+    public static void view_product() {
         System.out.println(name);
         System.out.println(quantity);
         System.out.println(price + "\n");
