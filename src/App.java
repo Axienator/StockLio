@@ -1,42 +1,42 @@
+
 import java.util.Scanner;
-import models.*;
+
+import options.ProductOptions;
 
 public class App {
 
-   public static void main(String[] args) {
-        try(Scanner sc = new Scanner(System.in)){
-            boolean isRunning = true;
+    public static Scanner sc = new Scanner(System.in);
 
-            while(isRunning) {
+    public static void main(String[] args) {
+        boolean isRunning = true;
 
-                System.out.println("""
-                    \nDashboard\n
-                    1. Product Management
-                    2. Stock Management
-                    3. Purchase Orders
-                    0. Exit
-                """);
-                
-                int choice = sc.nextInt();
-                sc.nextLine();
+        while (isRunning) {
 
-                switch(choice) {
-                    case 1 -> {
-                        
-                    }
-                    case 2 -> {
-                        System.out.println("Stock Management");
-                        
-                    }
-                    case 3 -> {
-                        Orders.main(args);
-                    }
-                    case 0 -> {
-                        System.out.println("Thank you for using the System!");
-                    }
+            System.out.println("""
+                \nDashboard\n
+                1. Product Management
+                2. Stock Management
+                3. Purchase Orders
+                0. Exit
+            """);
+
+            int choice = sc.nextInt();
+            sc.nextLine();
+
+            switch (choice) {
+                case 1 ->
+                    ProductOptions.product_options(sc);
+                case 2 -> {
+                    System.out.println("Stock Management");
+
+                }
+                case 3 -> {
+
+                }
+                case 0 -> {
+                    System.out.println("Thank you for using the System!");
                 }
             }
-            sc.close();
         }
     }
 }
